@@ -3,7 +3,7 @@
 ---
 
 - [Nexon Korea](https://company.nexon.com/) ( 2018 ~ 2020 )
-  - devCat G1 Level ( 2018 ~ 2020 )
+  - devCAT Studio - G1 Level ( 2018 ~ 2020 )
 - [The Pinkfong Company](https://thepinkfongcompany.com/) ( 2020 ~ )
   - Lead Programmer ( 2022 ~ )
 
