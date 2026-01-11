@@ -2,12 +2,16 @@
 
 ---
 
-- [Nexon Korea](https://company.nexon.com/) ( 2018 ~ 2020 )  
+- [Nexon Korea](https://company.nexon.com/) ( 2018 ~ 2020 )
+  - devCat G1 Level ( 2018 ~ 2020 )
 - [The Pinkfong Company](https://thepinkfongcompany.com/) ( 2020 ~ )
+  - Lead Programmer ( 2022 ~ )
 
 ---
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=simdaesoo&theme=github_dark" alt="profile"/>
+- 2021 Kakao Commerce - Top Programmers
+
+---
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/28b02bbc9ad9f7a503c43775aebeb515dc2da5fc/topics/nodejs/nodejs.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/28b02bbc9ad9f7a503c43775aebeb515dc2da5fc/topics/typescript/typescript.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/28b02bbc9ad9f7a503c43775aebeb515dc2da5fc/topics/docker/docker.png"></code>
