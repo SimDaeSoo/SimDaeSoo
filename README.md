@@ -6,6 +6,7 @@
   - devCAT Studio - G1 Level ( 2018 ~ 2020 )
 - [The Pinkfong Company](https://thepinkfongcompany.com/) ( 2020 ~ )
   - Lead Programmer ( 2022 ~ )
+- Keplion ( 2026 ~ )
 
 ---
 
